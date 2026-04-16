@@ -1,0 +1,73 @@
+body{
+    background: #111;
+    color: #fff;
+    font-family: Arial;
+    margin: 0;
+
+}
+
+/*Encabezazdo*/
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111;
+    padding: 15px;
+}   
+
+nav a{
+    color: #fff;
+    margin: 10px;
+    text-decoration: none;
+}
+.cartelera{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.pelicula{
+    background-color: #222;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+.pelicula img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+button{
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+/* Responsive */
+
+@media (max-width: 900px) {
+    .cartelera {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .cartelera {
+        grid-template-columns: 1fr;
+    }
+}
+.Serie{
+    background-color: #222;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+.Serie img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
